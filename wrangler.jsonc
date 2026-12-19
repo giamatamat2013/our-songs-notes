@@ -1,0 +1,6 @@
+{
+  "name": "our-songs-notes",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "songs.tamat.giamat13.com", "custom_domain": true }]
+}
